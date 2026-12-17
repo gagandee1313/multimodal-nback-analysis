@@ -12,7 +12,7 @@ Deep-learning models for analysing multimodal data from an n-back task, comparin
 | `transformer.ipynb` | Transformer |
 | `ensemble.ipynb` | Ensemble |
 
-## ⚠️ To complete before publishing this README (do not guess)
+## Project details
 - [ ] Objective: what exactly is predicted/classified (n-back level? workload? correctness?)
 - [ ] Data source: public dataset / university project / collected data — name it
 - [ ] Data type & size: modalities (EEG? eye-tracking? physiological?), participants/samples
