@@ -1,16 +1,8 @@
 # Multimodal N-Back Analysis
 
-Deep learning models for analysing multimodal data from an n-back task, comparing several neural network architectures on the same problem.
+Deep-learning models for analysing multimodal data from an n-back task, comparing several neural architectures on the same problem.
 
-## Objective
-[One or two sentences: what you were trying to predict or classify, for example the n-back level or the mental workload.]
-
-## Data
-- Source: [public dataset / university project / collected data]
-- Type: [for example EEG, eye-tracking, physiological signals]
-- Size: [number of participants or samples, if known]
-
-## Models Implemented
+## Models implemented
 | Notebook | Model |
 |---|---|
 | `RNN.ipynb` | Recurrent Neural Network |
@@ -18,18 +10,14 @@ Deep learning models for analysing multimodal data from an n-back task, comparin
 | `GRU.ipynb` | Gated Recurrent Unit |
 | `Model_1DCNN.ipynb` | 1D Convolutional Neural Network |
 | `transformer.ipynb` | Transformer |
-| `ensemble.ipynb` | Ensemble of the models above |
+| `ensemble.ipynb` | Ensemble |
 
-## Results
-[Best model and its score, for example "Ensemble achieved XX% accuracy". Delete this section if you don't have numbers.]
+## ⚠️ To complete before publishing this README (do not guess)
+- [ ] Objective: what exactly is predicted/classified (n-back level? workload? correctness?)
+- [ ] Data source: public dataset / university project / collected data — name it
+- [ ] Data type & size: modalities (EEG? eye-tracking? physiological?), participants/samples
+- [ ] Best model + score from notebook outputs
+- [ ] Exact libraries/versions used
 
-## Tech Stack
-Python, Jupyter Notebook, [TensorFlow / Keras / PyTorch], [Pandas, NumPy, Scikit-learn]
-
-## How to Run
-1. Clone this repository.
-2. Install the required libraries.
-3. Open any notebook in Jupyter and run the cells in order.
-
-## Author
-Gagandeep Singh – [LinkedIn](https://linkedin.com/in/gagan-deep-singh-3a5262250)
+## How to run
+Open any notebook in Jupyter and run cells in order (dataset path may need updating).
